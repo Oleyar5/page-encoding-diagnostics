@@ -1,0 +1,75 @@
+{
+  "origin": "original-local-binary-fixtures-not-service-output",
+  "pages": [
+    {
+      "id": "utf8-bom",
+      "url": "https://example.test/archive/utf8-bom",
+      "bytes_file": "utf8-bom.bin",
+      "representation": "original-local-binary-fixture",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    },
+    {
+      "id": "windows-1252",
+      "url": "https://example.test/archive/windows-1252",
+      "bytes_file": "windows-1252.bin",
+      "representation": "original-local-binary-fixture",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    },
+    {
+      "id": "invalid-utf8",
+      "url": "https://example.test/archive/invalid-utf8",
+      "bytes_file": "invalid-utf8.bin",
+      "representation": "original-local-binary-fixture",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    },
+    {
+      "id": "conflicting-bom",
+      "url": "https://example.test/archive/conflicting-bom",
+      "bytes_file": "conflicting-bom.bin",
+      "representation": "original-local-binary-fixture",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    },
+    {
+      "id": "no-signal",
+      "url": "https://example.test/archive/no-signal",
+      "bytes_file": "no-signal.bin",
+      "representation": "original-local-binary-fixture",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    },
+    {
+      "id": "unknown-label",
+      "url": "https://example.test/archive/unknown-label",
+      "bytes_file": "unknown-label.bin",
+      "representation": "original-local-binary-fixture",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    },
+    {
+      "id": "inline-utf8",
+      "url": "https://example.test/archive/inline-utf8",
+      "bytes_file": "inline-utf8.bin",
+      "representation": "sdk-inline-utf8",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    }
+  ]
+}

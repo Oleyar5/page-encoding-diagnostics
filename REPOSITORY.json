@@ -1,0 +1,11 @@
+{
+  "name": "page-encoding-diagnostics",
+  "description": "Inspect returned page bytes for BOMs, declared charsets, and strict decoding failures while preserving originals and reporting uncertain cases for review.",
+  "topics": [
+    "character-encoding",
+    "unicode",
+    "python",
+    "web-scraping",
+    "diagnostics"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "origin": "original-local-binary-fixtures-not-service-output",
+  "summary": {
+    "pages": 7,
+    "passed": 2,
+    "review": 5
+  },
+  "status": "review",
+  "pages": [
+    {
+      "id": "utf8-bom",
+      "url": "https://example.test/archive/utf8-bom",
+      "status": "pass",
+      "issues": [],
+      "bytes": 43,
+      "sha256": "24ba11faf5d8a366a85e61d90566406882f889bda906bf421d69fb5bf3e02c42",
+      "representation": "original-local-binary-fixture",
+      "bom": "utf-8",
+      "declared_charsets": [
+        "utf-8"
+      ],
+      "decodes": {
+        "utf-8": {
+          "status": "pass",
+          "characters": 40
+        },
+        "utf-8-sig": {
+          "status": "pass",
+          "characters": 39
+        }
+      },
+      "selected_decoder": "utf-8-sig",
+      "scope": "returned bytes only; no proof of original network wire encoding"
+    },
+    {
+      "id": "windows-1252",
+      "url": "https://example.test/archive/windows-1252",
+      "status": "pass",
+      "issues": [],
+      "bytes": 49,
+      "sha256": "250a61a5350f8ee6cdd60c57bcf192f3d5f9aebc221f7cec398823c432a99a7e",
+      "representation": "original-local-binary-fixture",
+      "bom": null,
+      "declared_charsets": [
+        "windows-1252"
+      ],
+      "decodes": {
+        "utf-8": {
+          "status": "fail",
+          "byte_start": 35,
+          "byte_end": 36,
+          "reason": "invalid continuation byte"
+        },
+        "cp1252": {
+          "status": "pass",
+          "characters": 49
+        }
+      },
+      "selected_decoder": "cp1252",
+      "scope": "returned bytes only; no proof of original network wire encoding"
+    },
+    {
+      "id": "invalid-utf8",
+      "url": "https://example.test/archive/invalid-utf8",
+      "status": "review",
+      "issues": [
+        "strict decoding failed for explicit encoding"
+      ],
+      "bytes": 45,
+      "sha256": "d66a429a3b493c698a11118ad099b70c27b66e2ce3fb48bf72506b1664d61683",
+      "representation": "original-local-binary-fixture",
+      "bom": null,
+      "declared_charsets": [
+        "utf-8"
+      ],
+      "decodes": {
+        "utf-8": {
+          "status": "fail",
+          "byte_start": 32,
+          "byte_end": 33,
+          "reason": "invalid continuation byte"
+        }
+      },
+      "selected_decoder": null,
+      "scope": "returned bytes only; no proof of original network wire encoding"
+    },
+    {
+      "id": "conflicting-bom",
+      "url": "https://example.test/archive/conflicting-bom",
+      "status": "review",
+      "issues": [
+        "BOM conflicts with declared charset"
+      ],
+      "bytes": 47,
+      "sha256": "dbc27c60d0ac5b19eb5d1b8879de3428866ed59001b8a76219d079f895bfb9d8",
+      "representation": "original-local-binary-fixture",
+      "bom": "utf-8",
+      "declared_charsets": [
+        "windows-1252"
+      ],
+      "decodes": {
+        "utf-8": {
+          "status": "pass",
+          "characters": 45
+        },
+        "utf-8-sig": {
+          "status": "pass",
+          "characters": 44
+        },
+        "cp1252": {
+          "status": "pass",
+          "characters": 47
+        }
+      },
+      "selected_decoder": null,
+      "scope": "returned bytes only; no proof of original network wire encoding"
+    },
+    {
+      "id": "no-signal",
+      "url": "https://example.test/archive/no-signal",
+      "status": "review",
+      "issues": [
+        "no explicit encoding signal; UTF-8 success does not identify original encoding"
+      ],
+      "bytes": 56,
+      "sha256": "9efcd368948314a51e0ecf32aade2f4c72f579a6e2621cc287ef345617a99410",
+      "representation": "original-local-binary-fixture",
+      "bom": null,
+      "declared_charsets": [],
+      "decodes": {
+        "utf-8": {
+          "status": "pass",
+          "characters": 56
+        }
+      },
+      "selected_decoder": null,
+      "scope": "returned bytes only; no proof of original network wire encoding"
+    },
+    {
+      "id": "unknown-label",
+      "url": "https://example.test/archive/unknown-label",
+      "status": "review",
+      "issues": [
+        "unknown or unsupported declared charset"
+      ],
+      "bytes": 42,
+      "sha256": "1a83632abaa14ce2f231b0e19c2a20f27ff03a3b0790baa33fd52ee49ed493a0",
+      "representation": "original-local-binary-fixture",
+      "bom": null,
+      "declared_charsets": [
+        "fictional-x"
+      ],
+      "decodes": {
+        "utf-8": {
+          "status": "pass",
+          "characters": 42
+        }
+      },
+      "selected_decoder": null,
+      "scope": "returned bytes only; no proof of original network wire encoding"
+    },
+    {
+      "id": "inline-utf8",
+      "url": "https://example.test/archive/inline-utf8",
+      "status": "review",
+      "issues": [
+        "inline SDK text was encoded as UTF-8; original byte encoding is unavailable"
+      ],
+      "bytes": 41,
+      "sha256": "5b7fe30020ee6309637ca23068bee099fe1dffd1f6e597de4cf4cef3026c7067",
+      "representation": "sdk-inline-utf8",
+      "bom": null,
+      "declared_charsets": [
+        "windows-1252"
+      ],
+      "decodes": {
+        "utf-8": {
+          "status": "pass",
+          "characters": 40
+        },
+        "cp1252": {
+          "status": "pass",
+          "characters": 41
+        }
+      },
+      "selected_decoder": null,
+      "scope": "returned bytes only; no proof of original network wire encoding"
+    }
+  ]
+}

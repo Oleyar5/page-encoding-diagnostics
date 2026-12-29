@@ -1,0 +1,20 @@
+{
+  "title": "Diagnose returned page bytes before choosing a text decoder",
+  "meta_title": "Diagnose returned page bytes before choosing a text decoder",
+  "description": "Inspect returned page bytes for BOMs, declared charsets, and strict decoding failures while preserving originals and reporting uncertain cases for review.",
+  "keywords": [
+    "page encoding diagnostics",
+    "strict decoding",
+    "returned bytes",
+    "charset conflict"
+  ],
+  "slug": "page-encoding-diagnostics",
+  "author": "repository-owner",
+  "date": "2026-12-28",
+  "cover_alt": "",
+  "canonical_url": "",
+  "status": "draft",
+  "article_file": "README.md",
+  "content_type": "English GitHub pipeline tutorial",
+  "service_execution": "Authenticated collection unrun; original local fixtures and loopback SDK contract tests only."
+}
